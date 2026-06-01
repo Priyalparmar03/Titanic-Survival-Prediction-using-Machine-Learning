@@ -249,7 +249,7 @@ Titanic: Machine Learning from Disaster — Kaggle
 
 ## 👩‍💻 Author
 
-**Janvi Sanghavi**
+**Priyal Parmar**
 
 Machine Learning Enthusiast | Data Science | AI Developer
 
